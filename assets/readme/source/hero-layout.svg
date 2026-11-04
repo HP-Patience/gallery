@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">N-Gallery — 文件夹即相册</title>
+  <desc id="desc">深色相册封面。右侧预留真实图片拼贴层，左侧为项目标题；以 hero.png 作为 README 发布版本。</desc>
+  <rect width="1200" height="560" rx="24" fill="#111923"/>
+  <g id="title-block" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <path d="M56 62h25l9 9h32v30H56z" fill="none" stroke="#9cc8e7" stroke-width="2"/>
+    <text x="140" y="89" font-size="20" letter-spacing="3" fill="#9cc8e7">A PERSONAL PHOTO GALLERY</text>
+    <text x="52" y="223" font-size="92" font-weight="700" letter-spacing="-4" fill="#f4f6f8">N-Gallery</text>
+    <text x="58" y="293" font-size="38" fill="#f4f6f8">文件夹即相册。</text>
+    <path d="M58 337h68" stroke="#9cc8e7" stroke-width="3"/>
+    <text x="58" y="385" font-size="22" fill="#b1becb">收藏日常，让照片自己成页。</text>
+    <text x="58" y="493" font-size="20" fill="#b1becb">FOLDERS → ALBUMS → MOMENTS</text>
+  </g>
+  <g id="project-proof" aria-label="真实照片拼贴；相对于本源文件的本地依赖，仅用于编辑与导出">
+    <image href="hero-subject.png" x="620" y="0" width="580" height="560"/>
+  </g>
+</svg>
