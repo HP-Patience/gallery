@@ -1,103 +1,38 @@
+<p align="center">
+  <img src="assets/readme/hero.svg" width="100%" alt="gallery：极简瀑布流相册">
+</p>
 
-![屏幕截图 2026-03-19 164520](https://github.com/user-attachments/assets/770e53d0-c6a8-4be4-83bb-c73ac06f35b8)
+<p align="center">
+  <strong>一个极简风格的相册应用：把图片按文件夹丢进去，它就自动生成瀑布流页面。</strong><br>
+  Next.js 构建，无需数据库与后台，适合放个人作品或旅行照片。
+</p>
 
-# N-Gallery
+<p align="center">
+  <a href="https://github.com/HP-Patience/gallery"><img src="https://img.shields.io/github/stars/HP-Patience/gallery?style=flat-square&color=f2c14e" alt="GitHub stars"></a>
+  <a href="https://github.com/HP-Patience/gallery"><img src="https://img.shields.io/github/last-commit/HP-Patience/gallery?style=flat-square&color=3ec6b0" alt="最近提交"></a>
+  <a href="https://github.com/HP-Patience/gallery"><img src="https://img.shields.io/github/languages/top/HP-Patience/gallery?style=flat-square&color=8b93a1" alt="主要语言"></a>
+  <a href="https://github.com/HP-Patience/gallery"><img src="https://img.shields.io/badge/stack-Next.js-8b93a1?style=flat-square" alt="技术栈"></a>
+</p>
 
-一个基于 Next.js 构建的现代化相册应用，具有极简风格设计和瀑布流布局
+## 这是什么
 
-## 预览
+N-Gallery：极简风格的相册应用。核心设计是「文件夹即相册」——不用建数据库、不用写配置，把图片按目录组织好就能浏览。
 
-👉 [我的相册](https://img.2am.top)
+## 功能
 
-## 功能特点
+- 瀑布流布局，图片按原始比例排布
+- 自动识别相册文件夹并生成导航
+- 桌面与移动端自适应
+- 基于 `next/image` 的按需压缩与懒加载
 
-- 🎨 极简风格
-- 📱 响应式设计，适配各种设备
-- 🖼️ 瀑布流布局展示图片
-- 📁 自动识别相册文件夹
-- 🎲 随机排列图片
+## 运行
 
-## 技术栈
-
-- Next.js 14
-- React 18
-- TypeScript
-- Tailwind CSS
-
-## 安装和运行
-1. 克隆仓库
-```bash
-git clone https://github.com/forever218/N-Gallery.git
-```
-2. 安装依赖：
 ```bash
 npm install
-```
-3. 启动开发服务器：
-```bash
-npm run dev
-```
-打开浏览器访问 [http://localhost:3000](http://localhost:3000)
-
-## 构建和部署
-
-1. 构建生产版本：
-```bash
-npm run build
+npm run dev      # http://localhost:3000
+npm run build && npm start
 ```
 
-2. 启动生产服务器：
-```bash
-npm start
-```
+## 说明
 
-## 使用方法
-
-### 添加相册和图片
-
-1. 在 `public/albums` 目录下创建新的文件夹作为相册
-2. 将图片放入文件夹中
-3. 应用会自动识别新相册并显示在相册列表中
-
-### 支持的图片格式
-
-- JPEG (.jpg, .jpeg)
-- PNG (.png)
-- GIF (.gif)
-- WebP (.webp)
-
-## 项目结构
-
-```
-gallery-app/
-├── public/
-│   └── albums/           # 相册文件夹
-│       ├── album1/       # 相册1
-│       │   ├── image1.jpg
-│       │   └── image2.jpg
-│       └── album2/       # 相册2
-│           └── image1.png
-├── components/           # React组件
-│   ├── Layout.tsx        # 布局组件
-│   ├── MasonryGrid.tsx   # 瀑布流网格组件
-│   └── ImageViewer.tsx   # 图片查看器组件
-├── pages/                # Next.js页面
-│   ├── api/              # API路由
-│   │   ├── albums.ts     # 获取所有相册
-│   │   ├── images.ts     # 获取所有图片
-│   │   └── album/[id].ts # 获取特定相册的图片
-│   ├── _app.tsx          # 应用入口
-│   ├── _document.tsx     # HTML文档结构
-│   ├── index.tsx         # 主页
-│   ├── albums.tsx        # 相册列表页
-│   ├── album/[id].tsx    # 单个相册页
-│   └── about.tsx         # 关于页面
-├── styles/               # 样式文件
-│   └── globals.css       # 全局样式
-└── package.json          # 项目依赖
-```
-
-
-## 许可证
-
-MIT
+详细使用说明见 `N-Gallery使用说明.md`。图片直接放在 `public/` 下的相册目录里。
